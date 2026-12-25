@@ -270,7 +270,6 @@ export const PLACES: Place[] = [
     description: 'Pequeña aldea a la que se accede por una cueva natural atravesada por la carretera. Una parada curiosa si estamos por Ribadesella.',
     lat: 43.4450, lng: -5.0750, mapsQuery: 'Cuevas del Agua, Ribadesella, Asturias',
   },
-  {
 ]
 
 export function placeMapsQuery(p: Place): string {
